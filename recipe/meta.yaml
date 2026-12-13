@@ -3,7 +3,7 @@
 
 package:
   name: r-rpart.plot
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e15a40b577ad8eb83c461ec73e0a800cf9b3ec814ba63a6b57c0f66e00155d21
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
